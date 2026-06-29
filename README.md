@@ -1,4 +1,4 @@
-# FrenchPolArg
+# FrenchPolArg - Repository subject to updates!
 
 This repository contains the dataset FrenchPolArg, described in the paper **Anonymous**. It is structured as follows:
 
